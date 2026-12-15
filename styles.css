@@ -29,7 +29,8 @@ body {
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
 }
-.wrapper { max-width: 768px; margin: 66px auto 34px; padding: 0 24px; }
+/* Keep multi-block text selection inside the page, including in Safari. */
+.wrapper { display: flow-root; max-width: 768px; margin: 66px auto 34px; padding: 0 24px; overflow: clip; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 4px; }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 5px; }
